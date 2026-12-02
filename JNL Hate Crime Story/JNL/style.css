@@ -1,0 +1,35 @@
+/* Styles for Ella Schwartz's JNL data story */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f7f9fc; color: #243246; font-family: Arial, Helvetica, sans-serif; line-height: 1.8; }
+.masthead { background: #102a47; color: white; padding: 16px 24px; }
+.masthead-inner { max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.masthead a { color: #fff; text-decoration: none; }
+.brand { font-size: 13px; font-weight: 700; letter-spacing: .12em; }
+.brand span { font-weight: 400; color: #cad9eb; }
+.nav-link { font-size: 12px; letter-spacing: .12em; }
+.article { max-width: 880px; margin: 0 auto; padding: 42px 26px 70px; }
+.article-header { max-width: 820px; }
+.kicker { color: #2d6796; letter-spacing: .13em; text-transform: uppercase; font-size: 12px; font-weight: 700; }
+h1, h2, h3 { color: #172f4d; font-family: Georgia, 'Times New Roman', serif; line-height: 1.25; }
+h1 { font-size: clamp(2rem, 4vw, 3.3rem); margin: 15px 0 20px; }
+.byline { font-size: 14px; margin: 20px 0 28px; color: #5a6572; }
+.hero { margin: 0 0 40px; }
+.hero img { display: block; width: 100%; height: auto; border-radius: 5px; }
+figcaption { color: #667489; font-size: 12px; line-height: 1.5; margin-top: 8px; }
+.article-content { max-width: 760px; margin: 0 auto; }
+.article-content p { font-size: 17px; margin: 0 0 20px; }
+.article-content p.lead { font-size: 20px; line-height: 1.7; }
+h2 { font-size: clamp(1.5rem, 2.7vw, 2rem); margin: 48px 0 20px; }
+h3 { font-size: 23px; margin: 8px 0 12px; }
+.data-chart { margin: 36px 0; padding: 24px; background: #fff; border: 1px solid #dce4ed; border-radius: 8px; }
+.chart-intro p { color: #5e697b; font-size: 15px; }
+.section-label { font-size: 11px; color: #2d6796; letter-spacing: .15em; font-weight: bold; }
+.data-chart iframe { display: block; width: 100%; max-width: 100%; }
+.source-note { padding: 18px 22px; margin-top: 45px; background: #eaf1f8; border-left: 4px solid #376f9f; }
+.source-note h2 { font-size: 22px; margin: 0 0 10px; }
+.source-note p { font-size: 15px; margin-bottom: 0; }
+a { color: #175e9b; }
+a:hover { text-decoration: underline; }
+.footer { padding: 25px; background: #102a47; color: #edf3f9; text-align: center; font-size: 13px; }
+@media (max-width: 600px) { .article { padding: 25px 16px 45px; } .article-content p { font-size: 16px; } .article-content p.lead { font-size: 18px; } .data-chart { padding: 12px; } .brand { font-size: 11px; } }
